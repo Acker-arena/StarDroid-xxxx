@@ -1,0 +1,8 @@
+StarDroid-Keys/
+├─ README.md                       仓库首页（功能/构建/安装/升级/来源）
+├─ .gitignore                      忽略缓存、zip；APK 默认保留
+├─ patches/   virtual-keys-1.9.40.patch、native-smart-cast234.patch
+├─ source/    VirtualKeys.java、smart_targets_check.py
+├─ docs/      虚拟按键-说明.md、官方升级同步指南.md
+│  └─ images/ 13 张功能示意图
+└─ dist/      StarDroid-1.9.40-keys.apk（7.94 MB，SHA-256 已写入 README）
